@@ -22,21 +22,13 @@
 
 #define LAYER_STATE_16BIT         // 9 couches
 
-// ---- Souris (couche ACCENTS) et scroll (touches centrales) ------------------
+// ---- Souris (couche ACCENTS) ------------------------------------------------
 #undef MOUSEKEY_INTERVAL
 #define MOUSEKEY_INTERVAL 16
 #undef MOUSEKEY_TIME_TO_MAX
 #define MOUSEKEY_TIME_TO_MAX 30   // ~500 ms pour atteindre la vitesse max
 #undef MOUSEKEY_MAX_SPEED
 #define MOUSEKEY_MAX_SPEED 10
-#undef MOUSEKEY_WHEEL_DELAY
-#define MOUSEKEY_WHEEL_DELAY 0    // scroll franc dès le départ
-#undef MOUSEKEY_WHEEL_INTERVAL
-#define MOUSEKEY_WHEEL_INTERVAL 40
-#undef MOUSEKEY_WHEEL_MAX_SPEED
-#define MOUSEKEY_WHEEL_MAX_SPEED 8
-#undef MOUSEKEY_WHEEL_TIME_TO_MAX
-#define MOUSEKEY_WHEEL_TIME_TO_MAX 10
 
 // ---- Repris de la config Oryx -----------------------------------------------
 #define USB_SUSPEND_WAKEUP_DELAY 0

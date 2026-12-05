@@ -56,46 +56,46 @@ enum custom_keycodes {
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   [BASE] = LAYOUT_ergodox_pretty(
     XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, TT(STREAM),
-    KC_BSPC, FR_B,    FR_L,    FR_D,    FR_W,    FR_Z,    C(FR_L),      MS_WHLU, FR_QUOT, FR_F,    FR_O,    FR_U,    FR_J,    KC_DEL,
+    KC_BSPC, FR_B,    FR_L,    FR_D,    FR_W,    FR_Z,    XXXXXXX,      XXXXXXX, FR_QUOT, FR_F,    FR_O,    FR_U,    FR_J,    KC_DEL,
     KC_ESC,  FR_N,    HM_R,    HM_T,    HM_S,    FR_G,                           FR_Y,    HM_H,    HM_A,    HM_E,    FR_I,    FR_COLN,
-    KC_APP,  FR_Q,    FR_X,    FR_M,    FR_C,    FR_V,    KC_MUTE,      MS_WHLD, FR_K,    FR_P,    FR_DOT,  FR_COMM, FR_SLSH, FR_SCLN,
+    KC_APP,  FR_Q,    FR_X,    FR_M,    FR_C,    FR_V,    XXXXXXX,      XXXXXXX, FR_K,    FR_P,    FR_DOT,  FR_COMM, FR_SLSH, FR_SCLN,
     XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, TAB_ACC,                                          MO(FN),  XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
-                                                 MS_WHLL, MS_WHLR,      TT(GAME), XXXXXXX,
-                                                          TT(NUM),      KC_VOLU,
-                                        SPC_NUM, SFT_NAV, A(KC_ESC),    KC_VOLD, SFT_NUM, ENT_SYM
+                                                 XXXXXXX, TT(NUM),      TT(GAME), XXXXXXX,
+                                                          XXXXXXX,      XXXXXXX,
+                                        SPC_NUM, SFT_NAV, A(KC_ESC),    XXXXXXX, SFT_NUM, ENT_SYM
   ),
 
   [NUM] = LAYOUT_ergodox_pretty(
     _______, _______, _______, _______, _______, _______, _______,      _______, _______, _______, _______, _______, _______, _______,
-    _______, FR_ASTR, FR_7,    FR_8,    FR_9,    FR_MINS, G(C(FR_D)),   G(KC_TAB), _______, KC_LCTL, KC_LALT, KC_LGUI, _______, _______,
+    _______, FR_ASTR, FR_7,    FR_8,    FR_9,    FR_MINS, _______,      _______,   _______, KC_LCTL, KC_LALT, KC_LGUI, _______, _______,
     _______, FR_0,    HN_4,    HN_5,    HN_6,    FR_PLUS,                        _______, KC_LEFT, KC_DOWN, KC_UP,   KC_RGHT, _______,
-    _______, FR_DOT,  FR_1,    FR_2,    FR_3,    FR_COMM, A(FR_0),      G(FR_D), _______, KC_HOME, KC_PGDN, KC_PGUP, KC_END,  _______,
+    _______, FR_DOT,  FR_1,    FR_2,    FR_3,    FR_COMM, _______,      _______, _______, KC_HOME, KC_PGDN, KC_PGUP, KC_END,  _______,
     _______, _______, _______, _______, _______,                                          _______, _______, _______, _______, _______,
-                                                 G(C(KC_LEFT)), G(C(KC_RGHT)),  _______, _______,
-                                                          _______,      A(S(KC_EQL)),
-                                        _______, _______, _______,      A(S(KC_PMNS)), _______, _______
+                                                 _______, _______,      _______, _______,
+                                                          _______,      _______,
+                                        _______, _______, _______,      _______, _______, _______
   ),
 
   [SYM] = LAYOUT_ergodox_pretty(
     _______, _______, _______, _______, _______, _______, _______,      _______, _______, _______, _______, _______, _______, _______,
-    _______, _______, _______, FR_LBRC, FR_RBRC, SYM_CARET, G(S(FR_S)), G(KC_UP), FR_DQUO, FR_ASTR, FR_QUES, FR_DLR,  FR_GRV,  _______,
+    _______, _______, _______, FR_LBRC, FR_RBRC, SYM_CARET, _______,  _______, FR_DQUO, FR_ASTR, FR_QUES, FR_DLR,  FR_GRV,  _______,
     _______, FR_LCBR, HS_LPRN, HS_RPRN, HS_RCBR, FR_PLUS,                        FR_AMPR, HS_MINS, HS_UNDS, HS_EQL,  FR_EXLM, _______,
-    _______, _______, _______, FR_LABK, FR_RABK, FR_AT,   G(FR_V),      G(KC_DOWN), FR_PERC, FR_PIPE, FR_HASH, FR_TILD, FR_BSLS, _______,
+    _______, _______, _______, FR_LABK, FR_RABK, FR_AT,   _______,      _______, FR_PERC, FR_PIPE, FR_HASH, FR_TILD, FR_BSLS, _______,
     _______, _______, _______, _______, _______,                                          _______, _______, _______, _______, _______,
-                                                 G(KC_LEFT), G(KC_RGHT), _______, _______,
-                                                          _______,      C(FR_Y),
-                                        _______, _______, _______,      C(FR_Z), _______, _______
+                                                 _______, _______,      _______, _______,
+                                                          _______,      _______,
+                                        _______, _______, _______,      _______, _______, _______
   ),
 
   [FN] = LAYOUT_ergodox_pretty(
     KC_PWR,  _______, _______, _______, _______, _______, QK_BOOT,      _______, _______, _______, _______, _______, _______, _______,
-    _______, KC_F12,  KC_F7,   KC_F8,   KC_F9,   _______, XXXXXXX,      RM_ON,   RM_SATU, RM_SATD, RM_VALU, RM_VALD, RM_TOGG, _______,
+    _______, KC_F12,  KC_F7,   KC_F8,   KC_F9,   _______, _______,      _______,   RM_SATU, RM_SATD, RM_VALU, RM_VALD, RM_TOGG, _______,
     _______, KC_F11,  KC_F4,   KC_F5,   KC_F6,   LYR_COL,                        RM_PREV, KC_LCTL, KC_LALT, KC_LGUI, _______, RM_NEXT,
-    _______, KC_F10,  KC_F1,   KC_F2,   KC_F3,   _______, RM_TOGG,      RM_OFF,  RM_SPDU, RM_SPDD, RM_HUEU, RM_HUED, _______, _______,
+    _______, KC_F10,  KC_F1,   KC_F2,   KC_F3,   _______, _______,      _______,  RM_SPDU, RM_SPDD, RM_HUEU, RM_HUED, _______, _______,
     _______, _______, _______, _______, _______,                                          _______, _______, _______, _______, _______,
-                                                 XXXXXXX, XXXXXXX,      _______, _______,
-                                                          _______,      RM_VALU,
-                                        _______, _______, _______,      RM_VALD, _______, _______
+                                                 _______, _______,      _______, _______,
+                                                          _______,      _______,
+                                        _______, _______, _______,      _______, _______, _______
   ),
 
   // ---- Repris à l'identique d'Oryx (mêmes keycodes) ----
