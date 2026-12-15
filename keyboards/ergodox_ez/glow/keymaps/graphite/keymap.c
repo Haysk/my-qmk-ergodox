@@ -55,7 +55,7 @@ enum custom_keycodes {
 // clang-format off
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   [BASE] = LAYOUT_ergodox_pretty(
-    XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, TT(STREAM),
+    XXXXXXX, KC_F1,   KC_F2,   KC_F3,   KC_F4,   KC_F5,   KC_F11,       KC_F12,  KC_F6,   KC_F7,   KC_F8,   KC_F9,   KC_F10,  TT(STREAM),
     KC_BSPC, FR_B,    FR_L,    FR_D,    FR_W,    FR_Z,    XXXXXXX,      XXXXXXX, FR_QUOT, FR_F,    FR_O,    FR_U,    FR_J,    KC_DEL,
     KC_ESC,  FR_N,    HM_R,    HM_T,    HM_S,    FR_G,                           FR_Y,    HM_H,    HM_A,    HM_E,    FR_I,    FR_COLN,
     KC_APP,  FR_Q,    FR_X,    FR_M,    FR_C,    FR_V,    XXXXXXX,      XXXXXXX, FR_K,    FR_P,    FR_DOT,  FR_COMM, FR_SLSH, FR_SCLN,
