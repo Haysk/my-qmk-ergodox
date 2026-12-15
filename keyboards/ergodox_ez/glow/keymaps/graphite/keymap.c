@@ -193,11 +193,11 @@ bool get_chordal_hold(uint16_t tap_hold_keycode, keyrecord_t *tap_hold_record,
         return true; // pouces & co : pas de règle de main (comme &lt / smart shifts ZMK)
     }
     // Raccourcis à une main gauche :
-    // Ctrl sur S accepte C, V et Tab (Ctrl+C / Ctrl+V / Ctrl+Tab),
+    // Ctrl sur S accepte C, V, W et Tab (Ctrl+C / Ctrl+V / Ctrl+W / Ctrl+Tab),
     // Alt sur T accepte Tab (Alt+Tab).
     switch (tap_hold_keycode) {
         case HM_S:
-            if (other_keycode == FR_C || other_keycode == FR_V || other_keycode == TAB_ACC) {
+            if (other_keycode == FR_C || other_keycode == FR_V || other_keycode == FR_W || other_keycode == TAB_ACC) {
                 return true;
             }
             break;
