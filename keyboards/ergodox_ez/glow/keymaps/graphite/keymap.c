@@ -60,9 +60,9 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     KC_ESC,  FR_N,    HM_R,    HM_T,    HM_S,    FR_G,                           FR_Y,    HM_H,    HM_A,    HM_E,    FR_I,    FR_COLN,
     KC_APP,  FR_Q,    FR_X,    FR_M,    FR_C,    FR_V,    XXXXXXX,      XXXXXXX, FR_K,    FR_P,    FR_DOT,  FR_COMM, FR_SLSH, FR_SCLN,
     XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, TAB_ACC,                                          MO(FN),  XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
-                                                 XXXXXXX, TT(NUM),      TT(GAME), XXXXXXX,
+                                                 XXXXXXX, XXXXXXX,      TT(GAME), XXXXXXX,
                                                           XXXXXXX,      XXXXXXX,
-                                        SPC_NUM, SFT_NAV, A(KC_ESC),    XXXXXXX, SFT_NUM, ENT_SYM
+                                        SPC_NUM, SFT_NAV, FR_DLR,       XXXXXXX, SFT_NUM, ENT_SYM
   ),
 
   [NUM] = LAYOUT_ergodox_pretty(
