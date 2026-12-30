@@ -193,11 +193,11 @@ bool get_chordal_hold(uint16_t tap_hold_keycode, keyrecord_t *tap_hold_record,
         return true; // pouces & co : pas de règle de main (comme &lt / smart shifts ZMK)
     }
     // Raccourcis à une main gauche :
-    // Ctrl sur S accepte C, V, W et Tab (Ctrl+C / Ctrl+V / Ctrl+W / Ctrl+Tab),
+    // Ctrl sur S accepte C, V, W, Z et Tab (Ctrl+C / Ctrl+V / Ctrl+W / Ctrl+Z / Ctrl+Tab),
     // Alt sur T accepte Tab (Alt+Tab).
     switch (tap_hold_keycode) {
         case HM_S:
-            if (other_keycode == FR_C || other_keycode == FR_V || other_keycode == FR_W || other_keycode == TAB_ACC) {
+            if (other_keycode == FR_C || other_keycode == FR_V || other_keycode == FR_W || other_keycode == FR_Z || other_keycode == TAB_ACC) {
                 return true;
             }
             break;
@@ -211,8 +211,10 @@ bool get_chordal_hold(uint16_t tap_hold_keycode, keyrecord_t *tap_hold_record,
 }
 
 uint16_t get_flow_tap_term(uint16_t keycode, keyrecord_t *record, uint16_t prev_keycode) {
-    // require-prior-idle-ms uniquement sur les home row mods.
-    return is_home_row_mod(keycode) ? FLOW_TAP_TERM : 0;
+    // require-prior-idle-ms uniquement sur les home row mods, et seulement après
+    // une touche de frappe (lettres, espace, . , ; /) comme le défaut QMK :
+    // après Suppr, une flèche, Entrée... un Ctrl/Alt/Gui enchaîné reste un maintien.
+    return is_home_row_mod(keycode) && is_flow_tap_key(prev_keycode) ? FLOW_TAP_TERM : 0;
 }
 
 uint16_t get_quick_tap_term(uint16_t keycode, keyrecord_t *record) {
